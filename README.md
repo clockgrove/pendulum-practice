@@ -6,3 +6,4 @@ A throwaway repository made for one scenario of Pendulum's release check (`bench
 - digitSumSquared122919390(n): the square of the digit sum of an integer's absolute value
 - digitMaxPlusMin122919391(n): the largest decimal digit of an integer's absolute value plus its smallest
 - digitSumSquared122922350(n): the square of the digit sum of an integer's absolute value
+- digitMaxPlusMin122922351(n): the largest decimal digit of an integer's absolute value plus its smallest
