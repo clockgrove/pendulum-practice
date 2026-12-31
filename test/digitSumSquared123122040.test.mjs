@@ -14,3 +14,11 @@ test("digitSumSquared123122040: non-integer throws RangeError", () => {
   assert.throws(() => digitSumSquared123122040(1.5), expected);
   assert.throws(() => digitSumSquared123122040(NaN), expected);
 });
+
+test("digitSumSquared123122040: integers above MAX_SAFE_INTEGER are summed exactly", () => {
+  // 2 ** 56 is 72057594037927936, whose digits sum to 85.
+  assert.equal(digitSumSquared123122040(2 ** 56), 7225);
+  assert.equal(digitSumSquared123122040(-(2 ** 56)), 7225);
+  // 2 ** 100 is 1267650600228229401496703205376, whose digits sum to 115.
+  assert.equal(digitSumSquared123122040(2 ** 100), 13225);
+});
